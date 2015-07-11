@@ -1,4 +1,4 @@
-## Get token ##
+## Get token
 
 ```
 POST /tokens.json HTTP/1.1
@@ -11,7 +11,7 @@ Content-Type: application/json
 }
 ```
 
-## Get goals list ## 
+## Get goals list
 
 ```
 GET /goals.json HTTP/1.1
